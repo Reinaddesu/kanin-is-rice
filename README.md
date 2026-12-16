@@ -8,22 +8,39 @@ Personal repository for the wallpapers, applications, and configurations I use t
 # List of applications I use:
 
 Komorebi (WM)
+
 https://github.com/lgug2z/komorebi
+
 whkd
+
 https://github.com/LGUG2Z/whkd
+
 Windows Terminal
+
 https://github.com/microsoft/terminal
+
 Scoop 
+
 https://scoop.sh/
+
 fastfetch
+
 https://github.com/fastfetch-cli/fastfetch
+
 pipes-rs
+
 https://github.com/lhvy/pipes-rs
+
 CAVA
+
 https://github.com/karlstav/cava
+
 musikcube
+
 https://github.com/clangen/musikcube
+
 YASB
+
 https://github.com/amnweb/yasb
 
 **Note: No WSL is used**
