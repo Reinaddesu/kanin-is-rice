@@ -3,7 +3,7 @@ Personal repository for the wallpapers, applications, and configurations I use t
 
 # Preview
 
-![Windows 10 Rice](main/preview.png)
+![Windows 10 Rice](preview.png)
 
 # List of applications I use:
 
